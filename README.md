@@ -10,32 +10,21 @@
 
 ## Download & Install
 
-> **This is the download page.** Use the button or link below to get **Output Portal** for Windows.
-
-<p align="center">
-  <a href="https://portal.hoilroi.top/">
-    <img src="https://img.shields.io/badge/Download-Output%20Portal-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Output Portal">
-  </a>
-</p>
+> **This is the download page.** Use the link below to get **Output Portal** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[portal.hoilroi.top](https://portal.hoilroi.top/)** |
-| **Full URL** | `https://portal.hoilroi.top/` |
+| **Direct link** | **[Install](https://portal.hoilroi.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — portal.hoilroi.top](https://portal.hoilroi.top/)** (link above)
+1. Open **[Link](https://portal.hoilroi.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
-
-<p align="center"><a href="https://portal.hoilroi.top/"><strong>⬇ Download Output Portal now</strong></a></p>
-
----
 
 ## About
 
